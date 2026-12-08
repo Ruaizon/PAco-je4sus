@@ -1,0 +1,7 @@
+git clone (inserte link de Git)
+(clona  cof¿digo de red a tu pc, en visual)
+
+git commit -m
+(Guarda en mi pc)
+
+git commit -m "Primer Commit" -m "mas texto"
